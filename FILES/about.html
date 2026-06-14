@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Our Hotel</title>
+  <link rel="stylesheet" href="styles.css"> <!-- Make sure this is linked correctly -->
+  <style>
+    /* Navigation Bar Styles */
+    nav {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px 0;
+            text-align: center;
+        }
+
+    nav .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    nav .navbar li {
+      margin: 0 15px;
+    }
+
+    nav .navbar a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 8px 15px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav .navbar a:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 5px;
+    }
+
+    nav .navbar .book-now {
+      background-color: #FFA500;
+      color: white;
+      border-radius: 5px;
+      padding: 8px 20px;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    nav .navbar .book-now:hover {
+      background-color: #ff8800;
+      transform: scale(1.05);
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('resort4.jpg'); /* Replace with your background */
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .about-section {
+      background-color: rgba(0, 0, 50, 0.6);
+      padding: 50px;
+      text-align: center;
+    }
+
+    h1, h2 {
+      margin-bottom: 10px;
+    }
+
+    .content {
+      padding: 40px;
+    }
+
+    .content h2 {
+      margin-top: 40px;
+    }
+
+    .content ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .content ul li {
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="facilities.html">Facilities</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="login.html" class="book-now">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Section -->
+  <div class="about-section">
+    <h1>About Our Hotel</h1>
+    <p>Welcome to our luxurious resort, where comfort meets elegance. Located in the heart of nature, we provide the best facilities and services to ensure a memorable stay.</p>
+  </div>
+
+  <div class="content">
+    <h2>Hotel Timing</h2>
+    <p><strong>Check-in time:</strong> 15:00</p>
+    <p><strong>Check-out time:</strong> 11:00</p>
+
+    <h2>Address & Contact Information</h2>
+    <p>Airport Road, Agatti, Lakshadweep 682553</p>
+    <p><strong>Phone:</strong> 093422 14339</p>
+
+    <h2>Amenities</h2>
+    <ul>
+      <li>✅ Pool</li>
+      <li>✅ Free Breakfast</li>
+      <li>✅ Wi-Fi</li>
+      <li>✅ Beach Access</li>
+      <li>✅ Spa & Wellness</li>
+    </ul>
+  </div>
+
+</body>
+</html>

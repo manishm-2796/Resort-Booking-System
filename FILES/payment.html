@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <style>
+        body {
+            background-image: url('payment.jpg');
+            background-size: cover;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 20px;
+            width: 40%;
+            margin: 100px auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        select, input, button {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+        button {
+            background-color: orange;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .upi-logo {
+            width: 50px;
+            height: 50px;
+            margin: 5px;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Complete Your Payment</h2>
+        <p><strong>Booking ID:</strong> <span id="bookingID"></span></p>
+        <p><strong>Total Amount:</strong> ₹<span id="totalAmount"></span></p>
+
+        <label>Select Payment Method:</label>
+        <select id="paymentMethod" onchange="toggleUPI()">
+            <option value="razorpay">Razorpay</option>
+            <option value="phonepe">PhonePe</option>
+            <option value="paytm">Paytm</option>
+            <option value="gpay">Google Pay</option>
+        </select>
+
+        <div id="upiSection" class="hidden">
+            <img src="phonepe.png" class="upi-logo" id="phonepeLogo">
+            <img src="Paytm.png" class="upi-logo" id="paytmLogo">
+            <img src="gpay.jpg" class="upi-logo" id="gpayLogo">
+            <input type="text" id="upiID" placeholder="Enter UPI ID">
+        </div>
+
+        <button onclick="makePayment()">Make Payment</button>
+    </div>
+
+    <script>
+        document.getElementById("bookingID").innerText = new URLSearchParams(window.location.search).get("bookingID");
+        document.getElementById("totalAmount").innerText = new URLSearchParams(window.location.search).get("amount");
+
+        function toggleUPI() {
+            let paymentMethod = document.getElementById("paymentMethod").value;
+            let upiSection = document.getElementById("upiSection");
+
+            if (paymentMethod === "phonepe" || paymentMethod === "paytm" || paymentMethod === "gpay") {
+                upiSection.classList.remove("hidden");
+            } else {
+                upiSection.classList.add("hidden");
+            }
+        }
+
+        function makePayment() {
+            let paymentMethod = document.getElementById("paymentMethod").value;
+            let amount = document.getElementById("totalAmount").innerText;
+            let bookingID = document.getElementById("bookingID").innerText;
+
+            if (paymentMethod === "razorpay") {
+                var options = {
+                    "key": "rzp_test_BJNwX4ImRce5Q2",
+                    "amount": amount * 100,
+                    "currency": "INR",
+                    "name": "Resort Booking",
+                    "description": "Payment for Booking ID " + bookingID,
+                    "handler": function (response) {
+                        window.location.href = "razorpay_verify.php?payment_id=" + response.razorpay_payment_id + "&bookingID=" + bookingID + "&amount=" + amount;
+                    },
+                    "prefill": {
+                        "name": "Guest User",
+                        "email": "guest@example.com"
+                    },
+                    "theme": {
+                        "color": "#3399cc"
+                    }
+                };
+                var rzp1 = new Razorpay(options);
+                rzp1.open();
+            } else {
+                alert("Redirecting to " + paymentMethod + " UPI Payment");
+            }
+        }
+    </script>
+
+</body>
+</html>

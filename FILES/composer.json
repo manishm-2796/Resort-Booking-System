@@ -1,0 +1,23 @@
+{
+    "name": "myvendor/resort_booking",
+    "description": "A web-based application for resort bookings, including user registration and reporting features.",
+    "type": "project",
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "Myvendor\\ResortBooking\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "manish mishra"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "mpdf/mpdf": "*",
+        "setasign/fpdf": "^1.8",
+        "phpoffice/phpspreadsheet": "^4.1",
+        "razorpay/razorpay": "^2.9"
+    }
+}

@@ -1,0 +1,2 @@
+UserID,Title,FirstName,MiddleName,LastName,Email,Password,ContactNumber,Address,AadharNo,PurposeOfBooking,NoOfPersons,UserType
+9,Mr,raj,kumar,hirani,rajkhirani@gmail.com,$2y$10$9caDiNyZSqKaEf2CY4Nq7.92EPWiAs8vPDHnNR/BkM/kfyjcIul3a,7458962415,"bhopal, M.P.",741085209630,marriage,2,Guest

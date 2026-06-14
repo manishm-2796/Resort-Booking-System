@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Paradise Resort</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .hero {
+            background: url('resort.jpg') no-repeat center center/cover;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        nav {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin: 0 5px;
+            font-size: 16px;
+        }
+        nav a:hover {
+            background: #ff9900;
+            border-radius: 5px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background: #ff9900;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background: #cc7a00;
+        }
+        footer {
+            position: absolute;
+            bottom: 10px;
+            color: white;
+            font-size: 14px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1.2rem;
+            }
+            .btn {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+            <a href="register.html">Register</a>
+            <a href="login.html" class="btn">Book Now</a>
+            
+        </nav>
+
+        <h1>Welcome to Paradise Resort</h1>
+        <p>Experience Luxury & Comfort Like Never Before</p>
+        <a href="login.html" class="btn">Book Your Stay</a>
+
+        <footer>&copy; 2025 Paradise Resort. All rights reserved.</footer>
+    </div>
+
+</body>
+</html>

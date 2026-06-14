@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .title-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            background: white;
+            appearance: none;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Register</h2>
+        
+        <form action="register.php" method="POST">
+            <div class="title-container">
+                <select name="title" required>
+                    <option value="">-- Select Title --</option>
+                    <option value="Mr">Mr.</option>
+                    <option value="Ms">Ms.</option>
+                    <option value="Mrs">Mrs.</option>
+                    <option value="Dr">Dr.</option>
+                    <option value="Prof">Prof.</option>
+                </select>
+            </div>
+
+            <input type="text" name="firstName" placeholder="First Name" required>
+            <input type="text" name="middleName" placeholder="Middle Name (Optional)">
+            <input type="text" name="lastName" placeholder="Last Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <input type="text" name="contactNumber" placeholder="Contact Number" required>
+            <input type="text" name="AadharNo" placeholder="Aadhar Number" required>
+            <input type="text" name="address" placeholder="Address" required>
+            <input type="text" name="purposeOfBooking" placeholder="Purpose of Booking" required>
+            <input type="number" name="noOfPersons" placeholder="No. of Persons" required min="1">
+            <button type="submit">Register</button>
+        </form>
+        
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+</body>
+</html>

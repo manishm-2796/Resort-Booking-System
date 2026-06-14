@@ -1,0 +1,11 @@
+ <Html>     
+<Head>      
+<Title>     
+Insert an Image  
+</Title>  
+</Head>  
+<Body>   
+Hello THIS IS MANISH <br>  
+<img src="" width="400" height="200"> <br>  
+</Body>  
+</Html>  
